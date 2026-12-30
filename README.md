@@ -1,5 +1,9 @@
 # Arduino Projects
 
+[![Explore Zaid's Arduino Lab](Arduino_Lab_Thumbnail.jpg)](https://zaidkamdar.github.io/Arduino-Projects/)
+
+**[Explore the interactive Arduino Lab →](https://zaidkamdar.github.io/Arduino-Projects/)**
+
 A collection of hands-on Arduino Uno R3 learning projects, covering digital outputs, inputs, analog sensors, calibration, and ultrasonic distance measurement.
 
 ## Projects
